@@ -1,31 +1,58 @@
 {
-  "generatedAt": "2026-12-01T05:17:16.141992+00:00",
+  "generatedAt": "2026-12-02T00:38:13.570303+00:00",
   "monkeytype": {
     "username": "theUnbeknownst",
     "profileUrl": "https://monkeytype.com/profile/theUnbeknownst",
-    "streak": 0,
-    "maxStreak": 0,
-    "completedTests": 0,
-    "hoursTyped": 0.0,
-    "xp": 0,
-    "personalBests": {},
-    "recentModes": [],
-    "lastUpdated": "2026-12-01T05:17:13.267661+00:00"
+    "streak": 1,
+    "maxStreak": 59,
+    "completedTests": 442,
+    "hoursTyped": 37.3,
+    "xp": 760346,
+    "personalBests": {
+      "time 30": {
+        "wpm": 64.0,
+        "raw": 64.0,
+        "acc": 99.4,
+        "con": 38.9
+      },
+      "time 60": {
+        "wpm": 72.0,
+        "raw": 72.0,
+        "acc": 96.2,
+        "con": 82.4
+      },
+      "time 120": {
+        "wpm": 76.1,
+        "raw": 76.1,
+        "acc": 98.7,
+        "con": 76.9
+      }
+    },
+    "recentModes": [
+      {
+        "name": "time 120",
+        "wpm": 76.1,
+        "raw": 78.8,
+        "acc": 98.7,
+        "con": 76.9
+      }
+    ],
+    "lastUpdated": "2026-12-02T00:38:11.098329+00:00"
   },
   "leetcode": {
     "username": "LekhanaRM",
     "profileUrl": "https://leetcode.com/LekhanaRM",
     "total": 350,
-    "easy": 147,
-    "medium": 181,
+    "easy": 146,
+    "medium": 182,
     "hard": 22,
-    "totalEasy": 979,
-    "totalMedium": 2154,
-    "totalHard": 995,
-    "beatsEasy": 94.7,
-    "beatsMedium": 92.7,
+    "totalEasy": 978,
+    "totalMedium": 2155,
+    "totalHard": 996,
+    "beatsEasy": 94.6,
+    "beatsMedium": 92.8,
     "beatsHard": 79.1,
-    "ranking": 416062,
+    "ranking": 416228,
     "reputation": 0,
     "streak": 11,
     "totalActiveDays": 73,
@@ -92,7 +119,7 @@
     "calendar30": {
       "1793664000": 1
     },
-    "lastUpdated": "2026-12-01T05:17:13.688581+00:00"
+    "lastUpdated": "2026-12-02T00:38:11.562601+00:00"
   },
   "sql": {
     "repo": "LekhanaMitta/8WeekSQLChallenge",
@@ -154,6 +181,6 @@
         "done": false
       }
     ],
-    "lastUpdated": "2026-12-01T05:17:16.141966+00:00"
+    "lastUpdated": "2026-12-02T00:38:13.570274+00:00"
   }
 }
