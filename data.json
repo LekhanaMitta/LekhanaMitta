@@ -1,35 +1,16 @@
 {
-  "generatedAt": "2027-01-01T10:26:29.075570+00:00",
+  "generatedAt": "2027-01-01T19:11:24.794777+00:00",
   "monkeytype": {
     "username": "theUnbeknownst",
     "profileUrl": "https://monkeytype.com/profile/theUnbeknownst",
-    "streak": 1,
-    "maxStreak": 59,
-    "completedTests": 450,
-    "hoursTyped": 37.5,
-    "xp": 770931,
-    "personalBests": {
-      "time 30": {
-        "wpm": 64.0,
-        "raw": 64.0,
-        "acc": 99.4,
-        "con": 38.9
-      },
-      "time 60": {
-        "wpm": 72.0,
-        "raw": 72.0,
-        "acc": 96.2,
-        "con": 82.4
-      },
-      "time 120": {
-        "wpm": 76.1,
-        "raw": 76.1,
-        "acc": 98.7,
-        "con": 76.9
-      }
-    },
+    "streak": 0,
+    "maxStreak": 0,
+    "completedTests": 0,
+    "hoursTyped": 0.0,
+    "xp": 0,
+    "personalBests": {},
     "recentModes": [],
-    "lastUpdated": "2027-01-01T10:26:26.455105+00:00"
+    "lastUpdated": "2027-01-01T19:11:22.078059+00:00"
   },
   "leetcode": {
     "username": "LekhanaRM",
@@ -109,7 +90,7 @@
       }
     ],
     "calendar30": {},
-    "lastUpdated": "2027-01-01T10:26:26.976115+00:00"
+    "lastUpdated": "2027-01-01T19:11:22.720155+00:00"
   },
   "sql": {
     "repo": "LekhanaMitta/8WeekSQLChallenge",
@@ -171,6 +152,6 @@
         "done": false
       }
     ],
-    "lastUpdated": "2027-01-01T10:26:29.075541+00:00"
+    "lastUpdated": "2027-01-01T19:11:24.794750+00:00"
   }
 }
